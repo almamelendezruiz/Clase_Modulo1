@@ -5,8 +5,8 @@ Este es un proyecto educativo básico desarrollado como parte de mi formación e
 
 ## 🧑‍💻 Autor
 **Alma** - Estudiante de Ingeniería Geológica y Desarrolladora Web en formación.
-Contacto: alma.melendez.ruiz@gmail.com
-GitHub: https://github.com/almamelendezruiz
+- **Contacto**: alma.melendez.ruiz@gmail.com
+- **GitHub**: https://github.com/almamelendezruiz
 
 ---
 *Este proyecto fue creado con fines educativos.*
