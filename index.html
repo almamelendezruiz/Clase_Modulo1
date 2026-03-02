@@ -1,11 +1,152 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Bases de la Geología | Introducción</title>
 </head>
+
 <body>
-    <h1>Hola mundo</h1>
-</body>
+
+    <header>
+        <h1>Intraducción a las bases de la Geología</h1>
+    </header>
+
+    <nav> 
+        <ol>
+            <li><a href="#intro"><h2>Introducción</h2></a></li>
+            <li><a href="#estructura"><h2>Estructura interna de la Tierra</h2></a></li>
+            <li><a href="#rocas"><h2>Tipos de rocas</h2></a></li>
+            <li><a href="#minerales"><h2>Minerales más abundantes</h2></a></li>
+            <li><a href="#trivia"><h2>Trivia</h2></a></li>
+        </ol>
+    </nav>
+    
+    <main>
+        <section id="intro">
+            <h2>Introducción</h2>
+            <p>La <strong>geología</strong> es la ciencia que estudia la Tierra, su composición, estructura, 
+                procesos y evolución a lo largo del tiempo. A través de la geología, podemos 
+                entender cómo se formaron las montañas, los océanos y los continentes, así 
+                como los procesos que han moldeado nuestro planeta a lo largo de millones de 
+                años.</p>
+        </section>
+
+        <section id="estructura">
+
+            <h2>Estructura interna de la Tierra</h2>
+            <p>La Tierra está compuesta por varias capas que pueden diferenciarse por sus 
+                propiedades físicas o químicas. 
+            </p>
+
+            <ul>
+                <li><h3>Propiedades físicas</h3></li>
+                <p>Las propiedades físicas de la Tierra se definen por su densidad, temperatura
+                    y estado de la materia. 
+                    De acuerdo con este modelo la estructura interna de la tierra se divide en 5
+                    capas principales: la <strong>litosfera</strong> que es sólida y rígida, la 
+                    <strong>astenosfera</strong> que es sólida pero plástica, la 
+                    <strong>mesosfera</strong> que es sólida, el <strong>núcleo externo</strong> 
+                    que es líquido y el <strong>núcleo interno</strong> que es sólido.
+                </p>
+
+                <li><h3>Propiedades químicas</h3></li>
+                <p>Las propiedades químicas de la Tierra se caracterizan debido a su composición 
+                    elemental. 
+                    De acuerdo con este modelo la estructura interna de la tierra se divide en 3
+                    capas principales: la <strong>corteza</strong> que está compuesta 
+                    principalmente por oxígeno, silicio, aluminio y hierro, mientras que el 
+                    <strong>manto</strong> y el <strong>núcleo</strong> contienen una mayor 
+                    proporción de hierro y níquel.
+                </p>
+            </ul>
+
+            <img src="https://geologiaweb.com/wp-content/uploads/2020/07/capas-internas-tierra.jpg"
+            alt="Capas internas de la Tierra" width="50%">
+
+        </section>
+
+        <section id="rocas">
+            <h2>Tipos de rocas</h2>
+
+            <p>
+                Existen tres tipos principales de rocas: ígneas, sedimentarias y metamórficas.
+            </p>
+
+            <table> 
+                <thead>
+                    <tr>
+                        <th>Tipo de Roca</th>
+                        <th>Origen</th>
+                        <th>Ejemplo</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Ígneas</td>
+                        <td>Enfriamiento de magma/lava</td>
+                        <td>Basalto / Granito</td>
+                    </tr>
+                    <tr>
+                        <td>Sedimentarias</td>
+                        <td>Deposición y litificación</td>
+                        <td>Arenisca / Caliza</td>
+                    </tr>
+                    <tr>
+                        <td>Metamórficas</td>
+                        <td>Presión y temperatura</td>
+                        <td>Mármol / Gneiss</td>
+                    </tr>
+                </tbody>
+            </table>
+            <br>
+            <img src="https://www.sgm.gob.mx/Web/MuseoVirtual/imagenes/rocas/ciclo-rocas.gif" 
+            alt="Ciclo de las rocas" width="50%">
+
+        </section>
+
+        <section id="minerales">
+            <h2>Minerales más abundantes</h2>
+            <p>Los minerales son sustancias sólidas naturales con una composición química definida.
+                Algunos de los minerales más abundantes en la Tierra incluyen el cuarzo, el 
+                feldespato y el mica.
+            </p>
+            <p>Para mas informacón consultar:</p>
+            <a href="https://noticiasdelaciencia.com/art/52294/algunos-de-los-minerales-mas-abundantes-en-la-tierra" 
+                target="_blank" rel="noopener noreferrer"> Algunos de los minerales más 
+                abundantes en la Tierra
+            </a>
+        </section>
+
+        <section id="trivia">
+            <h2>Trivia</h2>  
+            <form action="#" method="POST">
+                <fieldset> <legend><h3>Trivia</h3></legend>
+
+                    <label for="pregunta1">1. ¿Cuál es la capa física de la tierra que es líquida?
+                    </label>
+                    <br>
+                    <input type="text" id="pregunta1" name="nucleo_externo" placeholder="Respuesta">
+                    <br>
+                    <br>
+
+                    <label for="pregunta2">2. La______es la ciencia que estudia la Tierra, su 
+                        composición, estructura, procesos y evolución a lo largo del tiempo.
+                    </label>
+                    <br>
+                    <input type="text" id="pregunta2" name="geologia" placeholder="Respuesta">
+                    <br>
+                    <br>
+                    <button type="submit">Enviar respuestas</button>
+                </fieldset>
+            </form>
+        </section>
+
+        <footer>
+            <p>© 2026 Bases de la Geología. Todos los derechos reservados.</p>
+        </footer>
+
+    </main>
+</body>    
 </html>
